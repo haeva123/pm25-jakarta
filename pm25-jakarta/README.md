@@ -35,5 +35,4 @@ Hak atas data tetap pada penerbitnya; lisensi MIT di repo ini hanya berlaku untu
 `UAS_DL_PM25_Colab.ipynb` seluruh kode, `data/` data mentah dan bersih, `results/` metrik, `models/` bobot (seed 42),
 `figures/` gambar, `paper/` draft artikel. Catatan lanjutan: [NOTES.md](NOTES.md).
 
-## Alat AI
-Claude (Anthropic) dipakai secara luas: menulis kode, menjalankan eksperimen, analisis, mencari referensi, dan menyusun draft artikel.
+
