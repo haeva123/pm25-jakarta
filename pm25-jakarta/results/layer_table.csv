@@ -1,0 +1,7 @@
+layer,output_shape,activation,parameters
+Input,7 x 13,-,0
+"Conv1D (k=3, same padding)",7 x 32,ReLU,1280
+LSTM (last time step),32,tanh / sigmoid,8448
+Dense,16,ReLU,528
+Dropout (0.2),16,-,0
+Output (Dense),1,Linear,17
