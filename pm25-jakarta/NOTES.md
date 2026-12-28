@@ -13,7 +13,4 @@
 - Hanya 23 bulan, tanpa data cuaca; satu pembagian waktu; tanpa pencarian hiperparameter.
 - Target berupa indeks, bukan konsentrasi; input kosong diisi forward fill.
 
-## 3 ide skripsi
-1. Tambahkan data cuaca BMKG (hujan, angin) dan uji khusus pada hari penurunan/lonjakan tajam.
-2. Model spasio-temporal yang memakai riwayat kelima stasiun sekaligus, dibandingkan dengan model per stasiun.
-3. Peringatan dini hari "Tidak Sehat" (>100) dengan data multi-tahun dan quantile loss, dievaluasi dengan precision dan recall.
+
